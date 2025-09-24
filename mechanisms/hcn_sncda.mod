@@ -10,7 +10,7 @@ NEURON {
 	RANGE i, ehcn, g, gbar
     EXTERNAL apc_metap, fpc_metap
 	GLOBAL a0, b0, ah, bh, ac, bc, aa0, ba0
-	GLOBAL aa0, ba0, aah, bah, aac, bac
+	GLOBAL aah, bah, aac, bac
 	GLOBAL kon, koff, b, bf, gca, shift
     GLOBAL Vhalf, vh1, vh2, vh_shift, avh1, avh2, avh_shift
 	RANGE ai
